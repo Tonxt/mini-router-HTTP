@@ -1,11 +1,26 @@
 # mini-router-HTTP
 
-#que es? Es un programa que emula un servidor web al momento de realizar peticiones y respuestas HTTP.
+Servidor HTTP mínimo escrito en Java puro, sin frameworks. Recibe requests, los enruta según el método y la ruta, y devuelve una respuesta.
 
-#que hace? cuando llega un request HTTP, lee, y devuelve un response HTTP segun el tipo de peticion.
+Está hecho para entender cómo funciona HTTP por dentro, no para usarlo en producción.
 
-#como se usa? pendiente
+## ¿Qué hace?
 
-#en que estado esta? en desarrollo?
+1. Escucha conexiones en un puerto.
+2. Lee la primera línea del request: el método (GET, POST, etc.) y la ruta (`/usuarios`, por ejemplo).
+3. Decide qué respuesta corresponde según ese método y esa ruta.
+4. Devuelve un response HTTP con su estado, sus cabeceras y su cuerpo.
 
-#que aprendo de esto? protocolo HTTP, manejo de texto, peticiones y respuestas, arquitectura cliente-servidor.
+## ¿Cómo se usa?
+
+Pendiente. Esta sección se completa cuando el programa pueda ejecutarse.
+
+## Estado
+
+En desarrollo. Próximo paso: escuchar conexiones en un puerto.
+
+## ¿Qué aprendo con esto?
+
+- Protocolo HTTP: requests, responses, métodos, códigos de estado y cabeceras.
+- Manejo de texto y de flujos de datos.
+- Arquitectura cliente-servidor.
